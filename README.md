@@ -72,6 +72,4 @@ Open any notebook from the Jupyter file browser and run the cells from top to bo
 
 Issues and pull requests are welcome. For notebook changes, keep outputs or generated data out of the commit unless they are important for demonstrating the result.
 
-## Repository Name Suggestion
 
-**`python-data-analysis-notebooks`** is a clear, searchable name for this collection. The current name, `data-analysis`, is concise and already clearly communicates the purpose.
